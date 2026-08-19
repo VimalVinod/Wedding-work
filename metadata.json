@@ -1,0 +1,6 @@
+{
+  "name": "Amina & Shahul Wedding Invitation",
+  "description": "Luxury digital wedding invitation for Amina Subair and Shahul Hameed with event schedule, venue details, transit guide, and live countdown.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
