@@ -156,6 +156,33 @@ export const TransitSection: React.FC = () => {
                   Take buses through Thanneermukkom Bund Road via Muhamma towards Alappuzha. The route passes directly through <strong className="font-medium text-[#2f4f3e]">Mannanchery</strong>.
                 </p>
               </motion.div>
+
+              {/* Bus Option 4 - From Thiruvalla */}
+              <motion.div
+                whileHover={{ y: -3 }}
+                className="bg-gradient-to-br from-[#ffffff] via-[#fffdfa] to-[#faf5ec] border border-[#d4af37]/35 rounded-2xl p-5 sm:p-7 shadow-[0_8px_20px_rgba(0,0,0,0.03)] text-left transition-all"
+              >
+                <h4 className="font-cormorant text-xl sm:text-2xl font-semibold text-[#2f4f3e] mb-2">
+                  From Thiruvalla
+                </h4>
+                <p className="font-montserrat text-sm sm:text-base text-[#555] leading-relaxed font-light mb-3">
+                  <strong className="text-[#b78b3d] font-semibold">By Bus:</strong> Alternatively, board a KSRTC or private bus from Thiruvalla KSRTC Bus Stand heading toward Alappuzha via Changanassery / AC Road.
+                </p>
+                <div className="bg-[#f5eedf]/60 rounded-xl p-4 border border-[#d4af37]/20 space-y-2">
+                  <p className="font-montserrat text-xs sm:text-sm text-[#444] leading-relaxed">
+                    <strong className="text-[#b78b3d] font-semibold uppercase tracking-wider block mb-1">
+                      Alappuzha to the Venue (Local Bus):
+                    </strong>
+                    From the Alappuzha KSRTC Bus Stand or nearby Shavakotta Paalam, board any local private or KSRTC bus heading toward Muhamma, Thanneermukkom, or Cherthala (via the local coastal/inner road).
+                  </p>
+                  <p className="font-montserrat text-xs sm:text-sm text-[#444] leading-relaxed">
+                    Inform the conductor to drop you off at the <strong className="font-medium text-[#2f4f3e]">Ambanakulangara Bus Stop</strong>.
+                  </p>
+                  <p className="font-montserrat text-xs sm:text-sm text-[#8f6b25] font-medium pt-1">
+                    ✦ Walk 2–3 minutes from the bus stop to reach the Blue Sapphire Convention Centre.
+                  </p>
+                </div>
+              </motion.div>
             </div>
           </div>
 

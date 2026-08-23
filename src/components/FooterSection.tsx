@@ -1,14 +1,12 @@
 import React from 'react';
 import { motion } from 'motion/react';
-import { ArrowUp, Heart, Instagram, ExternalLink } from 'lucide-react';
+import { ArrowUp, Heart } from 'lucide-react';
 import { OrnateCorner } from './Decorations.tsx';
 
 export const FooterSection: React.FC = () => {
   const scrollToTop = () => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
-
-  const instagramUrl = "https://www.instagram.com/_vimal__20_?igsh=MXVtZTBpMHcxb3l5ZA==";
 
   return (
     <footer
@@ -68,30 +66,12 @@ export const FooterSection: React.FC = () => {
             ❦
           </div>
 
-          {/* Contact Us for More Works / Instagram Section */}
-          <div className="my-8 flex flex-col items-center">
-            <p className="font-montserrat text-xs tracking-[0.25em] text-[#d4af37] uppercase mb-3 font-medium">
-              Contact us for more works
-            </p>
-            <a
-              href={instagramUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              id="instagram-contact-btn"
-              className="inline-flex items-center gap-2.5 px-5 py-2.5 rounded-full bg-white/10 hover:bg-gradient-to-r hover:from-[#d4af37]/20 hover:to-[#b78b3d]/30 border border-[#d4af37]/50 text-xs sm:text-sm font-montserrat text-[#f4d98e] tracking-wider transition-all duration-300 hover:scale-105 hover:border-[#d4af37] hover:shadow-[0_8px_20px_rgba(212,175,55,0.2)] focus:outline-none focus:ring-2 focus:ring-[#d4af37]"
-            >
-              <Instagram className="w-4 h-4 text-[#d4af37]" />
-              <span>@_vimal__20_</span>
-              <ExternalLink className="w-3.5 h-3.5 opacity-70" />
-            </a>
-          </div>
-
           {/* Back to top button */}
           <button
             onClick={scrollToTop}
             id="back-to-top-btn"
             aria-label="Scroll back to top"
-            className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 hover:bg-white/20 border border-[#d4af37]/40 text-xs font-montserrat tracking-widest uppercase text-[#f4d98e] transition-all hover:scale-105 active:scale-95 mb-8 focus:outline-none focus:ring-2 focus:ring-[#d4af37]"
+            className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 hover:bg-white/20 border border-[#d4af37]/40 text-xs font-montserrat tracking-widest uppercase text-[#f4d98e] transition-all hover:scale-105 active:scale-95 mb-10 focus:outline-none focus:ring-2 focus:ring-[#d4af37]"
           >
             <ArrowUp className="w-3.5 h-3.5 text-[#d4af37]" />
             <span>Back to Top</span>
@@ -108,4 +88,5 @@ export const FooterSection: React.FC = () => {
     </footer>
   );
 };
+
 
